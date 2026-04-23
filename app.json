@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Byapar",
+    "slug": "Byapar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "byapar",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "android": {
+      "package": "com.byapar.byapar",
+      "googleServicesFile": "./google-services.json",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "./plugins/withFirebasePhoneAuth",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          },
+          "android": {
+            "compileSdkVersion": 35,
+            "targetSdkVersion": 34,
+            "minSdkVersion": 24,
+            "enableMultiDex": true,
+            "ndkVersion": "27.1.12297006"
+          }
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "useLibSQL": true
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4cea4646-be32-4876-9498-a6de416c76ad"
+      }
+    },
+    "owner": "aakashmahajan"
+  }
+}

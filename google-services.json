@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193084458519",
+    "project_id": "byapar-7986d",
+    "storage_bucket": "byapar-7986d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193084458519:android:7718d3ac4badfebf19fe52",
+        "android_client_info": {
+          "package_name": "com.byapar.byapar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVG0TDG9aP9NORBuIW_eefCENMDuR_zv8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
